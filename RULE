@@ -1,0 +1,36 @@
+IF Kognitif is Rendah AND Afektif is Rendah AND Psikomotorik is Rendah THEN Tidak Lulus
+IF Kognitif is Rendah AND Afektif is Rendah AND Psikomotorik is Sedang THEN Tidak Lulus
+IF Kognitif is Rendah AND Afektif is Rendah AND Psikomotorik is Tinggi THEN Tidak Lulus
+IF Kognitif is Rendah AND Afektif is Sedang AND Psikomotorik is Rendah THEN Tidak Lulus
+IF Kognitif is Rendah AND Afektif is Sedang AND Psikomotorik is Sedang THEN Tidak Lulus
+IF Kognitif is Rendah AND Afektif is Sedang AND Psikomotorik is Tinggi THEN Lulus dengan Catatan
+IF Kognitif is Rendah AND Afektif is Tinggi AND Psikomotorik is Rendah THEN Lulus dengan Catatan
+IF Kognitif is Rendah AND Afektif is Tinggi AND Psikomotorik is Sedang THEN Lulus dengan Catatan
+IF Kognitif is Rendah AND Afektif is Tinggi AND Psikomotorik is Tinggi THEN Lulus dengan Catatan
+IF Kognitif is Cukup AND Afektif is Rendah AND Psikomotorik is Rendah THEN Tidak Lulus
+IF Kognitif is Cukup AND Afektif is Rendah AND Psikomotorik is Sedang THEN Lulus dengan Catatan
+IF Kognitif is Cukup AND Afektif is Rendah AND Psikomotorik is Tinggi THEN Lulus dengan Catatan
+IF Kognitif is Cukup AND Afektif is Sedang AND Psikomotorik is Rendah THEN Lulus dengan Catatan
+IF Kognitif is Cukup AND Afektif is Sedang AND Psikomotorik is Sedang THEN Lulus dengan Catatan
+IF Kognitif is Cukup AND Afektif is Sedang AND Psikomotorik is Tinggi THEN Lulus
+IF Kognitif is Cukup AND Afektif is Tinggi AND Psikomotorik is Rendah THEN Lulus dengan Catatan
+IF Kognitif is Cukup AND Afektif is Tinggi AND Psikomotorik is Sedang THEN Lulus
+IF Kognitif is Cukup AND Afektif is Tinggi AND Psikomotorik is Tinggi THEN Lulus
+IF Kognitif is Sedang AND Afektif is Rendah AND Psikomotorik is Rendah THEN Tidak Lulus
+IF Kognitif is Sedang AND Afektif is Rendah AND Psikomotorik is Sedang THEN Lulus dengan Catatan
+IF Kognitif is Sedang AND Afektif is Rendah AND Psikomotorik is Tinggi THEN Lulus
+IF Kognitif is Sedang AND Afektif is Sedang AND Psikomotorik is Rendah THENLulus dengan Catatan
+IF Kognitif is Sedang AND Afektif is Sedang AND Psikomotorik is Sedang THEN Lulus
+IF Kognitif is Sedang AND Afektif is Sedang AND Psikomotorik is Tinggi THEN Lulus
+IF Kognitif is Sedang AND Afektif is Tinggi AND Psikomotorik is Rendah THEN Lulus
+IF Kognitif is Sedang AND Afektif is Tinggi AND Psikomotorik is Sedang THEN Lulus
+IF Kognitif is Sedang AND Afektif is Tinggi AND Psikomotorik is Tinggi THEN Lulus
+IF Kognitif is Tinggi AND Afektif is Rendah AND Psikomotorik is Rendah THEN Lulus
+IF Kognitif is Tinggi AND Afektif is Rendah AND Psikomotorik is Sedang THEN Lulus
+IF Kognitif is Tinggi AND Afektif is Rendah AND Psikomotorik is Tinggi THEN Lulus
+IF Kognitif is Tinggi AND Afektif is Sedang AND Psikomotorik is Rendah THEN Lulus
+IF Kognitif is Tinggi AND Afektif is Sedang AND Psikomotorik is Sedang THEN Lulus
+IF Kognitif is Tinggi AND Afektif is Sedang AND Psikomotorik is Tinggi THEN Lulus
+IF Kognitif is Tinggi AND Afektif is Tinggi AND Psikomotorik is Rendah THEN Lulus
+IF Kognitif is Tinggi AND Afektif is Tinggi AND Psikomotorik is Sedang THEN Lulus
+IF Kognitif is Tinggi AND Afektif is Tinggi AND Psikomotorik is Tinggi THEN Lulus
